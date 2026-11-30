@@ -1,5 +1,7 @@
 using System.Collections.Generic;
 using TMPro;
+using Unity.VisualScripting;
+
 using UnityEngine;
 
 public class HUD : MonoBehaviour
@@ -8,11 +10,22 @@ public class HUD : MonoBehaviour
     [SerializeField] private ChecklistItemUI _checklistItemPrefab;
     // Add member variables for all of the Text you'll need to update.
 
-    private List<ChecklistItemUI> _checklistItems;
+    private float timeLeft;
+    [SerializeField] private TMP_Text _timerDisplay;
+    private int commonPoints, uncommonPoints, rarePoints;
+
+    private List<ChecklistItemUI> _checklistItems = new List<ChecklistItemUI>();
 
     // ------------------------------------------------------------------------
     public void SetRequiredItems (List<GameObject> items)
     {
+        foreach(GameObject item in items)
+        {
+            ChecklistItemUI checklistItem = Instantiate(_checklistItemPrefab);
+            checklistItem.transform.SetParent(_checklistParent.transform);
+            checklistItem.SetItem(item);
+            _checklistItems.Add(checklistItem);
+        }
         // For every entry in 'items',
         //      create a new ChecklistItemUI GameObject.
         // Set its parent to _checklistParent.
@@ -26,6 +39,13 @@ public class HUD : MonoBehaviour
         // Find the ChecklistItem in _checklistItems whose required item is the
         //      'item' input for this method.
         // Tell that item we found it!
+        foreach(ChecklistItemUI checklistItem in _checklistItems)
+        {
+            if (checklistItem._requiredItem == item)
+            {
+                checklistItem.FoundItem();
+            }
+        }
     }
 
     // ------------------------------------------------------------------------
@@ -38,5 +58,9 @@ public class HUD : MonoBehaviour
     public void UpdateTimerText (float timeLeft)
     {
         // Update the timer text.
+        this.timeLeft = timeLeft;
+        
+        _timerDisplay.text = this.timeLeft.ToString();
+
     }
 }

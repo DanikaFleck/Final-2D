@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 // Add an enum to represent an item's rarity.
@@ -10,6 +11,7 @@ public class Kickable : MonoBehaviour
 
     private bool _wasKicked;
     private GameController _gameController;
+    private float _inertia = 8.0f;
 
     // ------------------------------------------------------------------------
     // You don't need to code in this method :)
@@ -22,10 +24,16 @@ public class Kickable : MonoBehaviour
     public void Kick(Vector3 force)
     {
         // Set the 'was kicked' flag.
-
+        _wasKicked = true;
+        
         // Add the input force to the rigidbody to make the item fly.
 
+        _rigidbody.AddForce(force * _inertia, ForceMode2D.Impulse);
+          
+
         // Let the GameController know this object was kicked.
+        _gameController.Kicked(gameObject);
+        
     }
 
     // ------------------------------------------------------------------------
