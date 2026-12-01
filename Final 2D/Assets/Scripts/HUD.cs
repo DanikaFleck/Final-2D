@@ -7,7 +7,7 @@ using UnityEngine;
 public class HUD : MonoBehaviour
 {
     [SerializeField] private Transform _checklistParent;
-    [SerializeField] private ChecklistItemUI _checklistItemPrefab;
+    [SerializeField] private GameObject _checklistItemPrefab;
     // Add member variables for all of the Text you'll need to update.
 
     private float timeLeft;
@@ -21,10 +21,11 @@ public class HUD : MonoBehaviour
     {
         foreach(GameObject item in items)
         {
-            ChecklistItemUI checklistItem = Instantiate(_checklistItemPrefab);
+            GameObject checklistItem = Instantiate(_checklistItemPrefab);
             checklistItem.transform.SetParent(_checklistParent.transform);
-            checklistItem.SetItem(item);
-            _checklistItems.Add(checklistItem);
+            ChecklistItemUI checkList = checklistItem.GetComponent<ChecklistItemUI>();
+            checkList.SetItem(item);
+            _checklistItems.Add(checkList);
         }
         // For every entry in 'items',
         //      create a new ChecklistItemUI GameObject.

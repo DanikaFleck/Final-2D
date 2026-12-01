@@ -46,6 +46,7 @@ public class KickAttack : MonoBehaviour
         {
             collision.gameObject.GetComponent<Kickable>().Kick(_kickAmount);
             
+            
         } else
         {
             Debug.Log("null");

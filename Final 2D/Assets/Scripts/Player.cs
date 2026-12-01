@@ -86,6 +86,8 @@ public class Player : MonoBehaviour
         // Either activate left or right kick based on character facing
         _attackTime = _attackCooldown;
         _animator.SetTrigger("Kick");
+        _gameController.GetComponent<HUD.KickedItem>();
+        
 
         if (_facingLeft)
         {
