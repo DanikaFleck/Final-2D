@@ -12,6 +12,7 @@ public class Kickable : MonoBehaviour
     private bool _wasKicked;
     private GameController _gameController;
     private float _inertia = 8.0f;
+    private TimedDestroy _timer;
 
     // ------------------------------------------------------------------------
     // You don't need to code in this method :)
@@ -25,6 +26,7 @@ public class Kickable : MonoBehaviour
     {
         // Set the 'was kicked' flag.
         _wasKicked = true;
+        Debug.Log("step 2: kick called");
         
         // Add the input force to the rigidbody to make the item fly.
 
@@ -40,13 +42,27 @@ public class Kickable : MonoBehaviour
     private void OnCollisionEnter2D(Collision2D collision)
     {
         // If this object was kicked, explode.
+        if (_wasKicked == true)
+        {
+            float beginTime = 2.0f;
+            _timer.BeginTimer(beginTime);
+            while ( _timer.IsFinished() == false)
+            {
+                Debug.Log(_timer.GetTimeLeft());
+            }
+            Explode();
+        }
     }
 
     // ------------------------------------------------------------------------
     private void Explode()
     {
         // Create the explosion VFX.
+        GameObject explosion = Instantiate(_explosionVfxPrefab);
+        explosion.transform.SetParent(gameObject.transform);
+
 
         // Destroy this item.
+        Destroy(gameObject);
     }
 }

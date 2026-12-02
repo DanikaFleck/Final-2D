@@ -17,7 +17,7 @@ public class HUD : MonoBehaviour
     private List<ChecklistItemUI> _checklistItems = new List<ChecklistItemUI>();
 
     // ------------------------------------------------------------------------
-    public void SetRequiredItems (List<GameObject> items)
+     public void SetRequiredItems (List<GameObject> items)
     {
         foreach(GameObject item in items)
         {
@@ -40,14 +40,35 @@ public class HUD : MonoBehaviour
         // Find the ChecklistItem in _checklistItems whose required item is the
         //      'item' input for this method.
         // Tell that item we found it!
-        foreach(ChecklistItemUI checklistItem in _checklistItems)
+        Debug.Log("step 4: kickedItem called");
+        foreach(ChecklistItemUI checklist in _checklistItems)
         {
-            if (checklistItem._requiredItem == item)
+            
+            if (item.CompareTag(checklist._requiredItem.tag))
             {
-                checklistItem.FoundItem();
+                Debug.Log(item.tag + " actual item in scene tag");
+                Debug.Log(checklist._requiredItem.tag + " required item");
+                Debug.Log("calling foundItem");
+                checklist.FoundItem();
+                break;
             }
         }
     }
+//     public void KickedItem(GameObject item)
+// {
+//     Debug.Log("step 4: kickedItem called");
+//     foreach(ChecklistItemUI checklist in _checklistItems)
+//     {
+//         Debug.Log($"Checking Kicked Object: [{item.name}] (Tag: {item.tag}) against Required Item: [{checklist._requiredItem.name}] (Tag: {checklist._requiredItem.tag})");
+
+//         if (item.CompareTag(checklist._requiredItem.tag))
+//         {
+//             Debug.Log("Tags matched! Calling foundItem");
+//             checklist.FoundItem();
+//             break;
+//         }
+//     }
+// }
 
     // ------------------------------------------------------------------------
     public void UpdatePointsText (int commonPoints, int uncommonPoints, int rarePoints)

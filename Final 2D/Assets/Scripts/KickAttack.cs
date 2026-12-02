@@ -44,12 +44,13 @@ public class KickAttack : MonoBehaviour
         
         if (collision.gameObject.GetComponent<Kickable>() != null)
         {
+            Debug.Log(" step 1: kick attack called");
             collision.gameObject.GetComponent<Kickable>().Kick(_kickAmount);
+            
             
             
         } else
         {
-            Debug.Log("null");
         }
     }
 }

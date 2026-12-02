@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -5,7 +6,7 @@ public class ChecklistItemUI : MonoBehaviour
 {
     [SerializeField] private Image _itemImage;
     [SerializeField] private Image _checkImage;
-    [SerializeField] private Sprite _filledCheckSprite;
+    [SerializeField] private Sprite _checkMark;
 
     public GameObject _requiredItem;
 
@@ -18,6 +19,7 @@ public class ChecklistItemUI : MonoBehaviour
 
         // Change our item sprite to the itemObject's SpriteRenderer's sprite.
         _itemImage.sprite = itemObject.GetComponent<SpriteRenderer>().sprite;
+        
 
     }
 
@@ -25,7 +27,8 @@ public class ChecklistItemUI : MonoBehaviour
     public void FoundItem ()
     {
         // Change our checkbox sprite to the filled checkbox version.
-        _checkImage.sprite = _filledCheckSprite;
+        Debug.Log("found item");
+        _checkImage.sprite = _checkMark;
     }
 
 }

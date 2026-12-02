@@ -96,8 +96,8 @@ public class GameController : MonoBehaviour
         // Based on the rarity of the object kicked, change the number of points
         //      for that rarity category.
         
-
+        Debug.Log(" step 3: kicked called");
         // Tell the HUD what item was kicked, and how many points we now have.
-        _hud.KickedItem(gameObject);
+        _hud.KickedItem(KickedItem);
     }
 }

@@ -68,16 +68,16 @@ public class Player : MonoBehaviour
         }
         
 
-        // Not mentioned in the instructions but I am allowing the player to move upward through platforms
-        if ( _isGrounded == false && _rigidbody.linearVelocity.y > 0)
-        {
-            gameObject.GetComponent<CapsuleCollider2D>().enabled = false;
+        // // Not mentioned in the instructions but I am allowing the player to move upward through platforms
+        // if ( _isGrounded == false && _rigidbody.linearVelocity.y > 0)
+        // {
+        //     gameObject.GetComponent<CapsuleCollider2D>().enabled = false;
             
 
-        } else
-        {
-            gameObject.GetComponent<CapsuleCollider2D>().enabled = true;
-        }
+        // } else
+        // {
+        //     gameObject.GetComponent<CapsuleCollider2D>().enabled = true;
+        // }
     }
 
     private void Kick()
@@ -86,7 +86,6 @@ public class Player : MonoBehaviour
         // Either activate left or right kick based on character facing
         _attackTime = _attackCooldown;
         _animator.SetTrigger("Kick");
-        _gameController.GetComponent<HUD.KickedItem>();
         
 
         if (_facingLeft)

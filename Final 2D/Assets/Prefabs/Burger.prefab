@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 4563517024959875274}
   - component: {fileID: 7566526565953428495}
   - component: {fileID: 3449530154576664283}
-  m_Layer: 0
+  m_Layer: 4
   m_Name: Burger
   m_TagString: Kickable
   m_Icon: {fileID: 0}
