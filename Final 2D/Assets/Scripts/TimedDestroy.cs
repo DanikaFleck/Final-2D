@@ -1,7 +1,9 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 // Write a timer that destroys the gameobject it's attached to when time is up.
 // Use this to remove your explosion VFX when they're done playing.
+
 public class TimedDestroy : MonoBehaviour
 {
     private float timeLeft;
@@ -19,7 +21,13 @@ public class TimedDestroy : MonoBehaviour
     //      how much time has passed since the last frame.
     // In this method body, use Time.deltaTime to decrease the the value of 
     //      our timer member variable every frame.
-        timeLeft -= Time.deltaTime;
+        if (IsFinished() == false){
+            timeLeft -= Time.deltaTime;
+            
+        } else {
+         Destroy(gameObject);
+        }
+       
     }
      public float GetTimeLeft()
     {
@@ -33,7 +41,10 @@ public class TimedDestroy : MonoBehaviour
     {
         if (timeLeft <= 0.0f)
         {
+            
+            
             return true;
+
         } else
         {
             return false;

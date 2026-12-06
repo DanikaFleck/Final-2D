@@ -42,7 +42,7 @@ public class KickAttack : MonoBehaviour
     private void OnCollisionEnter2D(Collision2D collision)
     {
         
-        if (collision.gameObject.GetComponent<Kickable>() != null)
+        if (collision.gameObject.GetComponent<Kickable>() != null )
         {
             Debug.Log(" step 1: kick attack called");
             collision.gameObject.GetComponent<Kickable>().Kick(_kickAmount);
@@ -51,6 +51,8 @@ public class KickAttack : MonoBehaviour
             
         } else
         {
+            
+
         }
     }
 }

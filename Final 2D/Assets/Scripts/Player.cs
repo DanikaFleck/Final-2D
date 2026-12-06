@@ -16,7 +16,7 @@ public class Player : MonoBehaviour
     [SerializeField] private float _jump;
     
     [SerializeField] private float _attackCooldown;
-    private float _attackTime;
+    private float _attackTime = 0.0f;
 
     private bool _facingLeft;
     private bool _isGrounded;
@@ -33,6 +33,7 @@ public class Player : MonoBehaviour
         // Detects input for left and right movement
         _rigidbody.linearVelocity = new Vector2(Input.GetAxis("Horizontal") * _speed, _rigidbody.linearVelocity.y);
         
+            _attackTime -= Time.deltaTime;
         if (Input.GetKey(KeyCode.W) && _isGrounded)
         {
             _isGrounded = false;
@@ -52,11 +53,12 @@ public class Player : MonoBehaviour
             _spriteRenderer.flipX = false;
             _facingLeft = false;
         }
-        _attackTime -= Time.deltaTime;
+        
 
         if (Input.GetKey(KeyCode.Space) && _attackTime <= 0.0f)
         {
             Kick();
+            _attackTime = 1.5f;
             //gameObject.GetComponent<KickAttack>().enabled = false;
         }
 

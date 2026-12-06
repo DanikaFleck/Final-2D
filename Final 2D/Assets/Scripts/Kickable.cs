@@ -1,7 +1,12 @@
+using System;
+using System.Collections;
+using System.Runtime.CompilerServices;
+using Mono.Cecil.Cil;
 using Unity.VisualScripting;
 using UnityEngine;
 
 // Add an enum to represent an item's rarity.
+public enum Rarity {Common = 0, Uncommon = 1, Rare = 2};
 
 public class Kickable : MonoBehaviour
 {
@@ -12,7 +17,11 @@ public class Kickable : MonoBehaviour
     private bool _wasKicked;
     private GameController _gameController;
     private float _inertia = 8.0f;
-    private TimedDestroy _timer;
+    [SerializeField] private TimedDestroy _timer;
+    float startTime = 0.4f;
+    public Rarity itemRarity;
+    
+
 
     // ------------------------------------------------------------------------
     // You don't need to code in this method :)
@@ -34,35 +43,42 @@ public class Kickable : MonoBehaviour
           
 
         // Let the GameController know this object was kicked.
-        _gameController.Kicked(gameObject);
+        
+        _gameController.Kicked(gameObject, itemRarity);
+        
         
     }
 
     // ------------------------------------------------------------------------
     private void OnCollisionEnter2D(Collision2D collision)
     {
+        
+
         // If this object was kicked, explode.
         if (_wasKicked == true)
         {
-            float beginTime = 2.0f;
-            _timer.BeginTimer(beginTime);
-            while ( _timer.IsFinished() == false)
-            {
-                Debug.Log(_timer.GetTimeLeft());
-            }
+           
             Explode();
         }
     }
 
-    // ------------------------------------------------------------------------
+  
+    //-----------------------------------------------------------------------
     private void Explode()
     {
         // Create the explosion VFX.
         GameObject explosion = Instantiate(_explosionVfxPrefab);
-        explosion.transform.SetParent(gameObject.transform);
-
+        explosion.transform.position = gameObject.transform.position;
+        
+        explosion.GetComponent<TimedDestroy>().BeginTimer(startTime);
 
         // Destroy this item.
-        Destroy(gameObject);
+       if (_timer.IsFinished() == true){
+            Destroy(gameObject);
+            
+            return;
+        }  
+        
+        
     }
 }

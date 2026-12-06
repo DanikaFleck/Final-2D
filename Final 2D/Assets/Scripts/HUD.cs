@@ -12,6 +12,12 @@ public class HUD : MonoBehaviour
 
     private float timeLeft;
     [SerializeField] private TMP_Text _timerDisplay;
+    [SerializeField] private TMP_Text _commonPointsDisplay;
+    [SerializeField] private TMP_Text _uncommonPointsDisplay;
+    [SerializeField] private TMP_Text _rarePointsDisplay;
+
+
+
     private int commonPoints, uncommonPoints, rarePoints;
 
     private List<ChecklistItemUI> _checklistItems = new List<ChecklistItemUI>();
@@ -43,37 +49,27 @@ public class HUD : MonoBehaviour
         Debug.Log("step 4: kickedItem called");
         foreach(ChecklistItemUI checklist in _checklistItems)
         {
-            
+            if (item == null || checklist == null || checklist._requiredItem == null)
+            {
+                continue;
+            } 
             if (item.CompareTag(checklist._requiredItem.tag))
             {
-                Debug.Log(item.tag + " actual item in scene tag");
-                Debug.Log(checklist._requiredItem.tag + " required item");
                 Debug.Log("calling foundItem");
                 checklist.FoundItem();
                 break;
             }
         }
+            
     }
-//     public void KickedItem(GameObject item)
-// {
-//     Debug.Log("step 4: kickedItem called");
-//     foreach(ChecklistItemUI checklist in _checklistItems)
-//     {
-//         Debug.Log($"Checking Kicked Object: [{item.name}] (Tag: {item.tag}) against Required Item: [{checklist._requiredItem.name}] (Tag: {checklist._requiredItem.tag})");
-
-//         if (item.CompareTag(checklist._requiredItem.tag))
-//         {
-//             Debug.Log("Tags matched! Calling foundItem");
-//             checklist.FoundItem();
-//             break;
-//         }
-//     }
-// }
 
     // ------------------------------------------------------------------------
     public void UpdatePointsText (int commonPoints, int uncommonPoints, int rarePoints)
     {
         // Update all of the text.
+        _commonPointsDisplay.text = ("Common: " + commonPoints);
+        _uncommonPointsDisplay.text = ("Uncommon: " + uncommonPoints);
+        _rarePointsDisplay.text = ("Rare: " + rarePoints);
     }
 
     // ------------------------------------------------------------------------
