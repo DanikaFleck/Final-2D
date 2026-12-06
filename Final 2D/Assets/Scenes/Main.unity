@@ -15439,6 +15439,10 @@ PrefabInstance:
       propertyPath: itemRarity
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 571765967}
     - target: {fileID: 5926871010336934616, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Name
       value: shrimp
@@ -16174,6 +16178,18 @@ PrefabInstance:
       propertyPath: _timer
       value: 
       objectReference: {fileID: 5046907123520794249, guid: ccf0529896a02d34ead0f41b532d4322, type: 3}
+    - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 571765967}
+    - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: m_Size.x
+      value: 0.76
+      objectReference: {fileID: 0}
+    - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: m_Size.y
+      value: 0.82
+      objectReference: {fileID: 0}
     - target: {fileID: 5926871010336934616, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Name
       value: coffee (3)
@@ -16819,13 +16835,21 @@ PrefabInstance:
       propertyPath: _timer
       value: 
       objectReference: {fileID: 5046907123520794249, guid: ccf0529896a02d34ead0f41b532d4322, type: 3}
+    - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 571765967}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Size.x
-      value: 1
+      value: 0.73
       objectReference: {fileID: 0}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Size.y
-      value: 1
+      value: 0.0001
+      objectReference: {fileID: 0}
+    - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: m_Offset.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5926871010336934616, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Name
@@ -17797,6 +17821,18 @@ PrefabInstance:
       propertyPath: _timer
       value: 
       objectReference: {fileID: 5046907123520794249, guid: ccf0529896a02d34ead0f41b532d4322, type: 3}
+    - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 571765967}
+    - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: m_Size.x
+      value: 0.76
+      objectReference: {fileID: 0}
+    - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: m_Size.y
+      value: 0.82
+      objectReference: {fileID: 0}
     - target: {fileID: 5926871010336934616, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Name
       value: coffee
@@ -18132,6 +18168,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 5046907123520794249, guid: ccf0529896a02d34ead0f41b532d4322, type: 3}
     - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 571765967}
+    - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: _explosionVfxPrefab
       value: 
       objectReference: {fileID: 3666510735952246973, guid: 05a7c7ee62fd31343977e7b813ab2d39, type: 3}
@@ -18281,6 +18321,56 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 557553917}
   m_CullTransparentMesh: 1
+--- !u!1 &571765965
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 571765966}
+  - component: {fileID: 571765967}
+  m_Layer: 0
+  m_Name: Audio Manager
+  m_TagString: Audio
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &571765966
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 571765965}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -480, y: -210.77626, z: 0}
+  m_LocalScale: {x: 0.7305936, y: 0.7305936, z: 0.7305936}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2050074051}
+  - {fileID: 1694363161}
+  m_Father: {fileID: 802140036}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &571765967
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 571765965}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba04806686676bf458d9ccc6b366f022, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  musicSource: {fileID: 2050074050}
+  SFXSource: {fileID: 1694363162}
+  background: {fileID: 8300000, guid: 4e0af789042d6ef4dae4faeec9b7fa4e, type: 3}
+  explosionSound: {fileID: 8300000, guid: fd882a714237e48e390b69123666090a, type: 3}
 --- !u!1 &583159617
 GameObject:
   m_ObjectHideFlags: 0
@@ -18441,7 +18531,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 23.9
+  m_fontSize: 27.45
   m_fontSizeBase: 20
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -18855,6 +18945,10 @@ PrefabInstance:
       propertyPath: itemRarity
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 571765967}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Size.y
       value: 1
@@ -18972,17 +19066,21 @@ PrefabInstance:
       propertyPath: itemRarity
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 571765967}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Size.x
-      value: 1
+      value: 0.7
       objectReference: {fileID: 0}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Size.y
-      value: 1
+      value: 0.0001
       objectReference: {fileID: 0}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Offset.y
-      value: 0
+      value: 0.09
       objectReference: {fileID: 0}
     - target: {fileID: 5926871010336934616, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Name
@@ -19222,13 +19320,21 @@ PrefabInstance:
       propertyPath: _timer
       value: 
       objectReference: {fileID: 5046907123520794249, guid: ccf0529896a02d34ead0f41b532d4322, type: 3}
+    - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 571765967}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Size.x
-      value: 1
+      value: 0.73
       objectReference: {fileID: 0}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Size.y
-      value: 1
+      value: 0.0001
+      objectReference: {fileID: 0}
+    - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: m_Offset.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5926871010336934616, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Name
@@ -19335,17 +19441,21 @@ PrefabInstance:
       propertyPath: _timer
       value: 
       objectReference: {fileID: 5046907123520794249, guid: ccf0529896a02d34ead0f41b532d4322, type: 3}
+    - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 571765967}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Size.x
-      value: 1
+      value: 0.81
       objectReference: {fileID: 0}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Size.y
-      value: 1
+      value: 0.0001
       objectReference: {fileID: 0}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Offset.y
-      value: 0
+      value: -0.04
       objectReference: {fileID: 0}
     - target: {fileID: 5926871010336934616, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Name
@@ -19589,17 +19699,21 @@ PrefabInstance:
       propertyPath: _timer
       value: 
       objectReference: {fileID: 5046907123520794249, guid: ccf0529896a02d34ead0f41b532d4322, type: 3}
+    - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 571765967}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Size.x
-      value: 1
+      value: 0.81
       objectReference: {fileID: 0}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Size.y
-      value: 1
+      value: 0.0001
       objectReference: {fileID: 0}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Offset.y
-      value: 0
+      value: -0.04
       objectReference: {fileID: 0}
     - target: {fileID: 5926871010336934616, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Name
@@ -19706,6 +19820,18 @@ PrefabInstance:
       propertyPath: _timer
       value: 
       objectReference: {fileID: 5046907123520794249, guid: ccf0529896a02d34ead0f41b532d4322, type: 3}
+    - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 571765967}
+    - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: m_Size.x
+      value: 0.76
+      objectReference: {fileID: 0}
+    - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: m_Size.y
+      value: 0.82
+      objectReference: {fileID: 0}
     - target: {fileID: 5926871010336934616, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Name
       value: coffee (2)
@@ -19815,6 +19941,10 @@ PrefabInstance:
       propertyPath: itemRarity
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 571765967}
     - target: {fileID: 5926871010336934616, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Name
       value: beermug (1)
@@ -19923,6 +20053,7 @@ RectTransform:
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 571765966}
   - {fileID: 607836670}
   - {fileID: 1060814024}
   - {fileID: 2014419987}
@@ -20102,17 +20233,21 @@ PrefabInstance:
       propertyPath: _timer
       value: 
       objectReference: {fileID: 5046907123520794249, guid: ccf0529896a02d34ead0f41b532d4322, type: 3}
+    - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 571765967}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Size.x
-      value: 1
+      value: 0.81
       objectReference: {fileID: 0}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Size.y
-      value: 1
+      value: 0.0001
       objectReference: {fileID: 0}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Offset.y
-      value: 0
+      value: -0.04
       objectReference: {fileID: 0}
     - target: {fileID: 5926871010336934616, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Name
@@ -20223,6 +20358,10 @@ PrefabInstance:
       propertyPath: itemRarity
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 571765967}
     - target: {fileID: 5926871010336934616, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Name
       value: milkshake
@@ -20328,13 +20467,21 @@ PrefabInstance:
       propertyPath: _timer
       value: 
       objectReference: {fileID: 5046907123520794249, guid: ccf0529896a02d34ead0f41b532d4322, type: 3}
+    - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 571765967}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Size.x
-      value: 1
+      value: 0.73
       objectReference: {fileID: 0}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Size.y
-      value: 1
+      value: 0.0001
+      objectReference: {fileID: 0}
+    - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: m_Offset.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5926871010336934616, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Name
@@ -20445,6 +20592,10 @@ PrefabInstance:
       propertyPath: itemRarity
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 571765967}
     - target: {fileID: 5926871010336934616, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Name
       value: lobster
@@ -21792,11 +21943,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7774014669459279460, guid: 54ebb3877ec37c94f9a378a5e575d1f3, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -8.79
+      value: 4.42
       objectReference: {fileID: 0}
     - target: {fileID: 7774014669459279460, guid: 54ebb3877ec37c94f9a378a5e575d1f3, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -2.36
+      value: 30.35
       objectReference: {fileID: 0}
     - target: {fileID: 7774014669459279460, guid: 54ebb3877ec37c94f9a378a5e575d1f3, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -21911,6 +22062,7 @@ MonoBehaviour:
   _explosionVfxPrefab: {fileID: 3666510735952246973, guid: 05a7c7ee62fd31343977e7b813ab2d39, type: 3}
   _timer: {fileID: 5046907123520794249, guid: ccf0529896a02d34ead0f41b532d4322, type: 3}
   itemRarity: 2
+  audioManager: {fileID: 571765967}
 --- !u!1 &1170846432
 GameObject:
   m_ObjectHideFlags: 0
@@ -22144,6 +22296,10 @@ PrefabInstance:
       propertyPath: itemRarity
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 571765967}
     - target: {fileID: 5926871010336934616, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Name
       value: beermug
@@ -22241,7 +22397,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 18.2
+  m_fontSize: 21.7
   m_fontSizeBase: 30
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -22390,6 +22546,10 @@ PrefabInstance:
       propertyPath: itemRarity
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 571765967}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Size.x
       value: 1
@@ -22555,17 +22715,21 @@ PrefabInstance:
       propertyPath: _timer
       value: 
       objectReference: {fileID: 5046907123520794249, guid: ccf0529896a02d34ead0f41b532d4322, type: 3}
+    - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 571765967}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Size.x
-      value: 1
+      value: 0.81
       objectReference: {fileID: 0}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Size.y
-      value: 1
+      value: 0.0001
       objectReference: {fileID: 0}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Offset.y
-      value: 0
+      value: -0.04
       objectReference: {fileID: 0}
     - target: {fileID: 5926871010336934616, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Name
@@ -22672,6 +22836,10 @@ PrefabInstance:
       propertyPath: _timer
       value: 
       objectReference: {fileID: 5046907123520794249, guid: ccf0529896a02d34ead0f41b532d4322, type: 3}
+    - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 571765967}
     - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: _explosionVfxPrefab
       value: 
@@ -22854,6 +23022,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 5046907123520794249, guid: ccf0529896a02d34ead0f41b532d4322, type: 3}
     - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 571765967}
+    - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: _explosionVfxPrefab
       value: 
       objectReference: {fileID: 3666510735952246973, guid: 05a7c7ee62fd31343977e7b813ab2d39, type: 3}
@@ -22958,6 +23130,22 @@ PrefabInstance:
       propertyPath: _timer
       value: 
       objectReference: {fileID: 5046907123520794249, guid: ccf0529896a02d34ead0f41b532d4322, type: 3}
+    - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 571765967}
+    - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: m_Size.x
+      value: 0.81
+      objectReference: {fileID: 0}
+    - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: m_Size.y
+      value: 0.0001
+      objectReference: {fileID: 0}
+    - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: m_Offset.y
+      value: -0.04
+      objectReference: {fileID: 0}
     - target: {fileID: 5926871010336934616, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Name
       value: pie
@@ -23067,6 +23255,10 @@ PrefabInstance:
       propertyPath: itemRarity
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 571765967}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Size.y
       value: 1
@@ -23088,6 +23280,135 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+--- !u!1 &1694363160
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1694363161}
+  - component: {fileID: 1694363162}
+  m_Layer: 2
+  m_Name: Explosion Source
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1694363161
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1694363160}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 329.20312, y: 841.1991, z: -5.2731876}
+  m_LocalScale: {x: 1.2407931, y: 1.2407931, z: 1.2407931}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 571765966}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!82 &1694363162
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1694363160}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: fd882a714237e48e390b69123666090a, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 0.502
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1001 &1708960830
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -23196,6 +23517,10 @@ PrefabInstance:
       propertyPath: itemRarity
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 571765967}
     - target: {fileID: 5926871010336934616, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Name
       value: Egg
@@ -23575,13 +23900,21 @@ PrefabInstance:
       propertyPath: _timer
       value: 
       objectReference: {fileID: 5046907123520794249, guid: ccf0529896a02d34ead0f41b532d4322, type: 3}
+    - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 571765967}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Size.x
-      value: 1
+      value: 0.73
       objectReference: {fileID: 0}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Size.y
-      value: 1
+      value: 0.0001
+      objectReference: {fileID: 0}
+    - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: m_Offset.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5926871010336934616, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Name
@@ -23825,6 +24158,18 @@ PrefabInstance:
       propertyPath: _timer
       value: 
       objectReference: {fileID: 5046907123520794249, guid: ccf0529896a02d34ead0f41b532d4322, type: 3}
+    - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 571765967}
+    - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: m_Size.x
+      value: 0.76
+      objectReference: {fileID: 0}
+    - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: m_Size.y
+      value: 0.82
+      objectReference: {fileID: 0}
     - target: {fileID: 5926871010336934616, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Name
       value: coffee (1)
@@ -24021,6 +24366,7 @@ MonoBehaviour:
   _explosionVfxPrefab: {fileID: 3666510735952246973, guid: 05a7c7ee62fd31343977e7b813ab2d39, type: 3}
   _timer: {fileID: 5046907123520794249, guid: ccf0529896a02d34ead0f41b532d4322, type: 3}
   itemRarity: 2
+  audioManager: {fileID: 571765967}
 --- !u!1 &1920789476
 GameObject:
   m_ObjectHideFlags: 0
@@ -24251,6 +24597,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 5046907123520794249, guid: ccf0529896a02d34ead0f41b532d4322, type: 3}
     - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 571765967}
+    - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: _explosionVfxPrefab
       value: 
       objectReference: {fileID: 3666510735952246973, guid: 05a7c7ee62fd31343977e7b813ab2d39, type: 3}
@@ -24365,7 +24715,7 @@ GameObject:
   - component: {fileID: 2050074051}
   - component: {fileID: 2050074050}
   m_Layer: 2
-  m_Name: Audio Source
+  m_Name: Background Source
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -24477,11 +24827,11 @@ Transform:
   m_GameObject: {fileID: 2050074049}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 265.31668, y: 671.4401, z: -4.249852}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 329.20312, y: 841.1991, z: -5.2731876}
+  m_LocalScale: {x: 1.2407931, y: 1.2407931, z: 1.2407931}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 571765966}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &2111923079
 PrefabInstance:
@@ -24575,13 +24925,21 @@ PrefabInstance:
       propertyPath: _timer
       value: 
       objectReference: {fileID: 5046907123520794249, guid: ccf0529896a02d34ead0f41b532d4322, type: 3}
+    - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 571765967}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Size.x
-      value: 1
+      value: 0.73
       objectReference: {fileID: 0}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Size.y
-      value: 1
+      value: 0.0001
+      objectReference: {fileID: 0}
+    - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: m_Offset.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5926871010336934616, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Name
@@ -24688,13 +25046,21 @@ PrefabInstance:
       propertyPath: _timer
       value: 
       objectReference: {fileID: 5046907123520794249, guid: ccf0529896a02d34ead0f41b532d4322, type: 3}
+    - target: {fileID: 4563517024959875274, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 571765967}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Size.x
-      value: 1
+      value: 0.73
       objectReference: {fileID: 0}
     - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Size.y
-      value: 1
+      value: 0.0001
+      objectReference: {fileID: 0}
+    - target: {fileID: 5159640769585733125, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
+      propertyPath: m_Offset.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5926871010336934616, guid: 54abeef9bb5388a4a91f9f17454e8de8, type: 3}
       propertyPath: m_Name
@@ -24898,12 +25264,12 @@ MonoBehaviour:
   _explosionVfxPrefab: {fileID: 3666510735952246973, guid: 05a7c7ee62fd31343977e7b813ab2d39, type: 3}
   _timer: {fileID: 5046907123520794249, guid: ccf0529896a02d34ead0f41b532d4322, type: 3}
   itemRarity: 2
+  audioManager: {fileID: 571765967}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 802140036}
-  - {fileID: 2050074051}
   - {fileID: 269638588}
   - {fileID: 629295609}
   - {fileID: 1429877371}

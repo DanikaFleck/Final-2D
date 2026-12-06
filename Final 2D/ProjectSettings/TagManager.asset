@@ -11,6 +11,7 @@ TagManager:
   - required 1
   - required 2
   - required 3
+  - Audio
   layers:
   - Default
   - TransparentFX

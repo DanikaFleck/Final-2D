@@ -46,7 +46,7 @@ public class HUD : MonoBehaviour
         // Find the ChecklistItem in _checklistItems whose required item is the
         //      'item' input for this method.
         // Tell that item we found it!
-        Debug.Log("step 4: kickedItem called");
+        // Debug.Log("step 4: kickedItem called");
         foreach(ChecklistItemUI checklist in _checklistItems)
         {
             if (item == null || checklist == null || checklist._requiredItem == null)
@@ -55,7 +55,7 @@ public class HUD : MonoBehaviour
             } 
             if (item.CompareTag(checklist._requiredItem.tag))
             {
-                Debug.Log("calling foundItem");
+                // Debug.Log("calling foundItem");
                 checklist.FoundItem();
                 break;
             }

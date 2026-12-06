@@ -104,17 +104,20 @@ public class GameController : MonoBehaviour
         {
             case Rarity.Common:
                 _commonPoints++;
+                Debug.Log(_commonPoints);
                 break;
             case Rarity.Uncommon:
                 _uncommonPoints++;
+                Debug.Log(_uncommonPoints);
                 break;
             case Rarity.Rare:
                 _rarePoints++;
+                Debug.Log(_rarePoints);
                 break;
         }
         _hud.UpdatePointsText(_commonPoints, _uncommonPoints, _rarePoints);
 
-        Debug.Log(" step 3: kicked called");
+        // Debug.Log(" step 3: kicked called");
         // Tell the HUD what item was kicked, and how many points we now have.
        
         
