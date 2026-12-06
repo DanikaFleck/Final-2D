@@ -34,7 +34,7 @@ public class Player : MonoBehaviour
         _rigidbody.linearVelocity = new Vector2(Input.GetAxis("Horizontal") * _speed, _rigidbody.linearVelocity.y);
         
             _attackTime -= Time.deltaTime;
-        if (Input.GetKey(KeyCode.W) && _isGrounded)
+        if (Input.GetKey(KeyCode.W) && _isGrounded || (Input.GetKey(KeyCode.UpArrow) && _isGrounded))
         {
             _isGrounded = false;
             
