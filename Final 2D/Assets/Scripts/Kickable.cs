@@ -1,7 +1,7 @@
 using System;
 using System.Collections;
 using System.Runtime.CompilerServices;
-using Mono.Cecil.Cil;
+// using Mono.Cecil.Cil;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.Analytics;
@@ -22,7 +22,7 @@ public class Kickable : MonoBehaviour
     float startTime = 0.4f;
     public Rarity itemRarity;
     [SerializeField] private AudioManager audioManager;
-    private int debugIndex = 1;
+    
     
 
 

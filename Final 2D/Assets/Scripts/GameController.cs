@@ -104,15 +104,15 @@ public class GameController : MonoBehaviour
         {
             case Rarity.Common:
                 _commonPoints++;
-                Debug.Log(_commonPoints);
+                
                 break;
             case Rarity.Uncommon:
                 _uncommonPoints++;
-                Debug.Log(_uncommonPoints);
+                
                 break;
             case Rarity.Rare:
                 _rarePoints++;
-                Debug.Log(_rarePoints);
+                
                 break;
         }
         _hud.UpdatePointsText(_commonPoints, _uncommonPoints, _rarePoints);

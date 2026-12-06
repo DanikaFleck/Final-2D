@@ -16236,7 +16236,7 @@ MonoBehaviour:
   _startGameUI: {fileID: 2014419989}
   _gameOverUI: {fileID: 1060814027}
   _player: {fileID: 629295612}
-  _maxTimeSeconds: 120
+  _maxTimeSeconds: 60
   required:
   - {fileID: 180949252436409125}
   - {fileID: 1089946315}
@@ -16291,7 +16291,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.85600007, y: 0.9016667}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -822.3, y: -39.6}
+  m_AnchoredPosition: {x: -822.3, y: -44.5}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &313888641
@@ -20100,7 +20100,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.85600007, y: 0.9016667}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -822, y: -79}
+  m_AnchoredPosition: {x: -822, y: -88}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &966132182
