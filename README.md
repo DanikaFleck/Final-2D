@@ -27,7 +27,7 @@ playtest report: I love the song choice and it fits very well with the visual ae
 
 playtest report: I love the song choice and it fits very well with the visual aesthetic! The level design is well crafted however I think the jump amount can be modified to make moving through the level more smooth. All features needed for milestone 2 are implemented, and work with no bugs found! Overall a very solid build!
 
-### In Class Final Devlogs
+## In Class Final Devlogs
 ### W9
 - When working on the final today in class, I started creating a tile pallete.
 - I was reviewing the notes from Week 6 to create a tile map.
