@@ -21,11 +21,12 @@ I like what you did with the background. Sometimes it felt like the kick was a b
 ### Milestone 2
 #### Report 1
 
-playtest report: I love the song choice and it fits very well with the visual aesthetic! The level design is well crafted however I think the jump amount can be modified to make moving through the level more smooth. All features needed for milestone 2 are implemented, and work with no bugs found! Overall a very solid build!
+Works exactly how its intended to! UI looks clean and works as expected. The level is cute and well put together. Mechanics work great. Controls feel responsive. Only thing is the collision of the character onto the platforms. It allows the cats head to poke through before actually colliding. Other than that its great!! again, love the level design!
 
 #### Report 2
 
-playtest report: I love the song choice and it fits very well with the visual aesthetic! The level design is well crafted however I think the jump amount can be modified to make moving through the level more smooth. All features needed for milestone 2 are implemented, and work with no bugs found! Overall a very solid build!
+All the mechanics work as intended! The game feels responsive and the UI is as it should be. The only criticism i have is that the items ui is cut off a bit on the right side edge. I simple move left or shrinking of the UI would fix. Other than that, amazing job! The level looks great and the music is whimsical.
+
 
 ## In Class Final Devlogs
 ### W9
