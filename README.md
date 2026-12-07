@@ -27,6 +27,17 @@ playtest report: I love the song choice and it fits very well with the visual ae
 
 playtest report: I love the song choice and it fits very well with the visual aesthetic! The level design is well crafted however I think the jump amount can be modified to make moving through the level more smooth. All features needed for milestone 2 are implemented, and work with no bugs found! Overall a very solid build!
 
+### In Class Final Devlogs
+### W9
+- When working on the final today in class, I started creating a tile pallete.
+- I was reviewing the notes from Week 6 to create a tile map.
+- I am still confused how to make a sprite sheet out of the tile map, but I'll watch a youtube video tonight.
+
+### W10
+- Fixed the checkbox UI to actually display
+- Required items also disply now
+- I was working on making sure that the items that are kicked get marked off under the hood and also within the UI (not done with that yet though)
+
 ## Open-Source Assets
 - [Interior sprites](https://rcpstd.itch.io/interior-tileset-asset-pack-16x16)
 - [Ninja cat sprites](https://opengameart.org/content/cat-fighter-sprite-sheet)
